@@ -56,6 +56,12 @@ layout: default
       {% include latest_posts.liquid %}
     {% endif %}
 
+    <!-- Publications -->
+    <h2>
+      <a href="{{ '/publications/' | relative_url }}" style="color: inherit">Publications</a>
+    </h2>
+    {% include publication_list.liquid %}
+
     <!-- Selected papers -->
     {% if page.selected_papers %}
       <h2>

@@ -1,0 +1,50 @@
+<div class="filter-container">
+  <label for="yearFilter">Filter by Year:</label>
+  <select id="yearFilter" onchange="filterByYear()">
+    <option value="all">All</option>
+    <option value="2027">2027</option>
+  </select>
+</div>
+
+<table class="publication-list">
+  <tbody>
+    <tr data-year="2027">
+      <td style="padding:16px;width:20%;vertical-align:middle">
+        <div class="one">
+          <img src="{{ '/assets/img/publication_preview/synctap.png' | relative_url }}" width="100%" alt="SyncTAP">
+        </div>
+      </td>
+      <td style="padding:8px;width:80%;vertical-align:middle">
+        <a href="https://kaist-viclab.github.io/synctap-site/">
+          <span class="papertitle">SyncTAP: Tracking Any Point from Unsynchronized Multi-View Videos</span>
+        </a>
+        <br>
+        <strong>Semyeong Yu</strong>,
+        <a href="https://sites.google.com/view/jaehomoon/">Jaeho Moon</a>,
+        <a href="https://www.viclab.kaist.ac.kr/professor">Munchurl Kim</a><sup>&dagger;</sup>
+        <br>
+        <em>ICLR</em>, 2027
+        <br>
+        <a href="https://kaist-viclab.github.io/synctap-site/">project page</a>
+        <p>
+          SyncTAP jointly estimates sub-frame per-view time offsets and one-to-one correspondent 2D/3D trajectories from unsynchronized multi-view videos.
+        </p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<script>
+  function filterByYear() {
+    var selectedYear = document.getElementById('yearFilter').value;
+    var rows = document.querySelectorAll('tr[data-year]');
+
+    rows.forEach(function (row) {
+      if (selectedYear === 'all' || row.getAttribute('data-year') === selectedYear) {
+        row.style.display = '';
+      } else {
+        row.style.display = 'none';
+      }
+    });
+  }
+</script>

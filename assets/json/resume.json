@@ -1,10 +1,8 @@
 {
   "basics": {
     "name": "Semyeong Yu",
-    "label": "Computer Vision",
     "image": "Venice.jpg",
     "email": "semyu01@kaist.ac.kr",
-    "url": "https://semyeong-yu.github.io/",
     "summary": "",
     "location": {
       "address": "2712 Broadway St",
@@ -21,25 +19,15 @@
       }
     ]
   },
-  "work": [
+  "interests": [
     {
-      "name": "Task : Quantization of Deep-Learning Models on Pytorch and ONNX",
-      "position": "Internship at Company: Deep in Sight",
-      "url": "https://www.dinsight.ai/",
-      "startDate": "2023-06-26",
-      "endDate": "2023-08-23",
-      "highlights": ["Quantization"]
-    }
-  ],
-  "volunteer": [
+      "name": "Computer Vision",
+      "icon": "fa-solid fa-tag",
+      "keywords": ["Depth Estimation", "2D/3D point tracking", "4D Gaussian Splatting", "Diffusion and Flow Matching"]
+    },
     {
-      "organization": "People's Climate March",
-      "position": "Lead Organizer",
-      "url": "https://example.com",
-      "startDate": "2014-04-01",
-      "endDate": "2015-07-01",
-      "summary": "Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.",
-      "highlights": ["Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march.", "Men of the year 2014 by Time magazine"]
+      "name": "&nbsp;",
+      "keywords": ["Vision-Language Models", "Vision-Language-Action models", "Physical AI", "World Models"]
     }
   ],
   "education": [
@@ -69,7 +57,25 @@
       "url": "https://www.viclab.kaist.ac.kr/",
       "studyType": "M.S.",
       "startDate": "2024-09-02",
-      "courses": ["Video Computing", "Image Computing"]
+      "endDate": "2026-08-31",
+      "courses": ["2D/3D point tracking", "4D scene reconstruction with Gaussian Splatting"]
+    },
+    {
+      "institution": "VICLab at KAIST (Korea Advanced Institute of Science and Technology)",
+      "location": "Daejeon, Korea",
+      "url": "https://www.viclab.kaist.ac.kr/",
+      "studyType": "Ph.D.",
+      "startDate": "2026-09-01",
+      "courses": ["4D scene reconstruction with Gaussian Splatting", "Generative World Models"]
+    }
+  ],
+  "publications": [
+    {
+      "name": "SyncTAP: Tracking Any Point from Unsynchronized Multi-View Videos",
+      "publisher": "International Conference on Learning Representations (ICLR) 2027",
+      "releaseDate": "2027",
+      "url": "https://kaist-viclab.github.io/synctap-site/",
+      "summary": "Semyeong Yu, Jaeho Moon, Munchurl Kim"
     }
   ],
   "awards": [
@@ -79,6 +85,74 @@
       "awarder": "KAIST College of Engineering",
       "url": "https://engineering.kaist.ac.kr/",
       "summary": "Top 3% at Electrical Engineering Department"
+    }
+  ],
+  "work": [
+    {
+      "name": "Task : Quantization of Deep-Learning Models on Pytorch and ONNX",
+      "position": "Internship at Company: Deep in Sight",
+      "url": "https://www.dinsight.ai/",
+      "startDate": "2023-06-26",
+      "endDate": "2023-08-23",
+      "highlights": ["Quantization"]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Korean",
+      "fluency": "Native",
+      "icon": ""
+    },
+    {
+      "language": "English",
+      "fluency": "Conversational",
+      "icon": ""
+    },
+    {
+      "language": "Python/C",
+      "fluency": "Proficient",
+      "icon": ""
+    },
+    {
+      "language": "C++/CUDA",
+      "fluency": "Intermediate",
+      "icon": ""
+    }
+  ],
+  "projects": [
+    {
+      "name": "MusicEM",
+      "summary": "MusicEM : Music Generation Model based on Emotion Sequence from the Movie Dialogues",
+      "highlights": ["multi-modal", "transformer", "sentimental analysis", "music generation"],
+      "startDate": "2023-04-24",
+      "endDate": "2023-06-16",
+      "url": "https://drive.google.com/file/d/1uyYmYQyk3Bj6C6xlYIBu20eSk2UwYPu6/view?usp=sharing"
+    },
+    {
+      "name": "AI-Based Autonomous Rover",
+      "summary": "Task : Avoid Obstacles and Grasp Landmines",
+      "highlights": ["ROS, Gazebo, Jetson Orin Nano, Armpi Pro", "ORB_SLAM3, tag : localization", "Node-Link Dijkstra : global path planner", "Motion Primitive : local path planner", "PID control : mobile robot controller", "YOLOv5 : object detection", "Pose Estimation : depth image to point cloud", "LLM : task planner", "Grasping : manipulator controller"],
+      "startDate": "2024-03-04",
+      "endDate": "2024-06-07",
+      "url": "https://www.youtube.com/watch?v=lC3vR2oJAB4"
+    },
+    {
+      "name": "Video Colorization, Joint SR and VFI",
+      "summary": "User-tunable Video Colorization and Joint Video Super-Resolution and Frame Interpolation",
+      "highlights": ["SVCNet: Sribble-based Video Colorization", "DeMFI: Video Frame Interpolation", "PixelShuffle: SR", "MoTIF: Continuous Space-Time Video Super Resolution (C-STVSR)"],
+      "startDate": "2024-10-30",
+      "endDate": "2024-12-07"
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "People's Climate March",
+      "position": "Lead Organizer",
+      "url": "https://example.com",
+      "startDate": "2014-04-01",
+      "endDate": "2015-07-01",
+      "summary": "Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.",
+      "highlights": ["Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march.", "Men of the year 2014 by Time magazine"]
     }
   ],
   "certificates": [
@@ -125,29 +199,6 @@
       "icon": "fa-solid fa-clipboard-check"
     }
   ],
-  "publications": [
-    {
-      "name": "Zur Elektrody/namik bewegter Körper",
-      "publisher": "Annalen der Physik",
-      "releaseDate": "1905-06-30",
-      "url": "https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies",
-      "summary": "It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source."
-    },
-    {
-      "name": "Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt",
-      "publisher": "Annalen der Physik",
-      "releaseDate": "1905-03-18",
-      "url": "https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt",
-      "summary": "In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921."
-    },
-    {
-      "name": "Die Grundlage der allgemeinen Relativitätstheorie",
-      "publisher": "Annalen der Physik",
-      "releaseDate": "1916-03-20",
-      "url": "https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie",
-      "summary": "The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914)."
-    }
-  ],
   "skills": [
     {
       "name": "Physics",
@@ -163,42 +214,6 @@
       ]
     }
   ],
-  "languages": [
-    {
-      "language": "Korean",
-      "fluency": "Native",
-      "icon": ""
-    },
-    {
-      "language": "English",
-      "fluency": "Conversational",
-      "icon": ""
-    },
-    {
-      "language": "Python/C",
-      "fluency": "Proficient",
-      "icon": ""
-    },
-    {
-      "language": "C++/CUDA",
-      "fluency": "Intermediate",
-      "icon": ""
-    }
-  ],
-  "interests": [
-    {
-      "name": "Computer Vision",
-      "icon": "fa-solid fa-tag",
-      "keywords": [
-        "Neural Radiance Fields",
-        "3D Gaussian Splatting",
-        "Diffusion",
-        "Depth Estimation",
-        "Super Resolution",
-        "Video Motion Deblurring"
-      ]
-    }
-  ],
   "references": [
     {
       "name": "Professor John Doe",
@@ -209,31 +224,6 @@
       "name": "Professor John Doe",
       "icon": "fa-solid fa-thumbtack",
       "reference": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit. D"
-    }
-  ],
-  "projects": [
-    {
-      "name": "MusicEM",
-      "summary": "MusicEM : Music Generation Model based on Emotion Sequence from the Movie Dialogues",
-      "highlights": ["multi-modal", "transformer", "sentimental analysis", "music generation"],
-      "startDate": "2023-04-24",
-      "endDate": "2023-06-16",
-      "url": "https://drive.google.com/file/d/1uyYmYQyk3Bj6C6xlYIBu20eSk2UwYPu6/view?usp=sharing"
-    },
-    {
-      "name": "AI-Based Autonomous Rover",
-      "summary": "Task : Avoid Obstacles and Grasp Landmines",
-      "highlights": ["ROS, Gazebo, Jetson Orin Nano, Armpi Pro", "ORB_SLAM3, tag : localization", "Node-Link Dijkstra : global path planner", "Motion Primitive : local path planner", "PID control : mobile robot controller", "YOLOv5 : object detection", "Pose Estimation : depth image to point cloud", "LLM : task planner", "Grasping : manipulator controller"],
-      "startDate": "2024-03-04",
-      "endDate": "2024-06-07",
-      "url": "https://www.youtube.com/watch?v=lC3vR2oJAB4"
-    },
-    {
-      "name": "Video Colorization, Joint SR and VFI",
-      "summary": "User-tunable Video Colorization and Joint Video Super-Resolution and Frame Interpolation",
-      "highlights": ["SVCNet: Sribble-based Video Colorization", "DeMFI: Video Frame Interpolation", "PixelShuffle: SR", "MoTIF: Continuous Space-Time Video Super Resolution (C-STVSR)"],
-      "startDate": "2024-10-30",
-      "endDate": "2024-12-07"
     }
   ]
 }

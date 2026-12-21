@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: main
 permalink: /
 subtitle: Do Your Best #<a href='#'>Affiliations</a>. Address. Contacts. Moto. Etc.
 
@@ -19,9 +19,15 @@ social: true # includes social icons at the bottom of the page
 ---
 
 Hello!
-I am a second-year M.S. student at Korea Advanced Institute of Science and Technology (KAIST), advised by Prof. Munchurl Kim.  
+I am a first-year Ph.D. student at [VICLab](https://www.viclab.kaist.ac.kr/) of Korea Advanced Institute of Science and Technology (KAIST), advised by Prof. Munchurl Kim.  
 
-I am interested in Computer Vision : Deep-Learning application within the field of Image and Video processing.  
+## Research
+
+My works focus on Computer Vision research
+
+[1] in the fields of 3D image/video understanding: (1) 2D/3D point tracking, (2) 4D scene reconstruction with Gaussian Splatting;
+
+[2] in the fields of generative models: (1) vision-language models, (2) vision-language-action models, (3) world models, etc.
 
 Thank you for visiting my page.
 

@@ -32,3 +32,11 @@
 "planck":
   - firstname: ["Max"]
     url: https://en.wikipedia.org/wiki/Max_Planck
+
+"moon":
+  - firstname: ["Jaeho", "J."]
+    url: https://sites.google.com/view/jaehomoon/
+
+"kim":
+  - firstname: ["Munchurl", "M."]
+    url: https://www.viclab.kaist.ac.kr/professor
