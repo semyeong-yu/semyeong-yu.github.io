@@ -738,7 +738,6 @@ footer.sticky-bottom {
         }
 
         > em {
-          border-bottom: 1px solid;
           font-style: normal;
         }
 
@@ -1174,5 +1173,32 @@ swiper-container {
 
   .papertitle {
     font-weight: 700;
+  }
+
+  td:last-child > div {
+    margin-bottom: 0.7rem;
+  }
+}
+
+.publications ol.bibliography li {
+  .title,
+  .author,
+  .periodical,
+  .project-links {
+    margin-bottom: 0.7rem;
+  }
+}
+
+.venue-abbr {
+  color: #ff0000;
+  font-weight: bold;
+}
+
+a.project-link {
+  color: var(--global-text-color);
+  text-decoration: underline;
+
+  &:hover {
+    color: var(--global-text-color);
   }
 }
