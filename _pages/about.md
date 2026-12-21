@@ -1,6 +1,6 @@
 ---
 layout: about
-title: home
+title: Home
 permalink: /
 subtitle: Do Your Best #<a href='#'>Affiliations</a>. Address. Contacts. Moto. Etc.
 
