@@ -80,10 +80,12 @@ layout: default
           <div class="card mt-3 p-3">
             <h3 class="card-title font-weight-medium">
               {%- case data[0] -%}
-                {%- when 'publications' -%}
-                  Papers
+                {%- when 'research_projects' -%}
+                  Research Project Experience
+                {%- when 'work' -%}
+                  Work Experience
                 {%- when 'projects' -%}
-                  Undergraduate Projects
+                  Undergraduate Project Experience
                 {%- else -%}
                   {{ data[0] | capitalize }}
               {%- endcase -%}
@@ -98,7 +100,7 @@ layout: default
                   {% include resume/work.liquid %}
                 {% when 'volunteer' %}
                   {% include resume/volunteer.liquid %}
-                {% when 'projects' %}
+                {% when 'projects', 'research_projects' %}
                   {% include resume/projects.liquid %}
                 {% when 'awards' %}
                   {% include resume/awards.liquid %}

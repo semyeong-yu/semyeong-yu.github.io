@@ -504,6 +504,7 @@ jsonresume:
   # - volunteer
   - awards
   - projects
+  - research_projects
   # - certificates
   # - skills
   - languages

@@ -88,14 +88,11 @@
       "summary": "Top 3% at Electrical Engineering Department"
     }
   ],
-  "work": [
+  "research_projects": [
     {
-      "name": "Task : Quantization of Deep-Learning Models on Pytorch and ONNX",
-      "position": "Internship at Company: Deep in Sight",
-      "url": "https://www.dinsight.ai/",
-      "startDate": "2023-06-26",
-      "endDate": "2023-08-23",
-      "highlights": ["Quantization"]
+      "name": "SW STAR LAB (IITP)",
+      "summary": "Deep Learning Based Visual Representational Learning and Rendering of Static and Dynamic Scenes",
+      "startDate": "2025-01-01"
     }
   ],
   "languages": [
@@ -118,6 +115,16 @@
       "language": "C++/CUDA",
       "fluency": "Intermediate",
       "icon": ""
+    }
+  ],
+  "work": [
+    {
+      "name": "Task : Quantization of Deep-Learning Models on Pytorch and ONNX",
+      "position": "Internship at Company: Deep in Sight",
+      "url": "https://www.dinsight.ai/",
+      "startDate": "2023-06-26",
+      "endDate": "2023-08-23",
+      "highlights": ["Quantization"]
     }
   ],
   "projects": [
