@@ -1,5 +1,6 @@
 ---
 layout: distill
+published: false
 title: Deblurring NeRF Summary
 date: 2026-01-27 12:00:00
 description: brief summary
