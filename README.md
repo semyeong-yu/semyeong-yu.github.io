@@ -6,10 +6,10 @@ Personal academic website of **Semyeong Yu**, a Ph.D. student at [VICLab](https:
 
 ## Pages
 
-- **main**: introduction, research interests, and a publication list with a year filter
-- **cv**: education, papers, awards, work experience, and projects
-- **publications**: papers with abstracts, BibTeX, and project page links
-- **blog**: paper reviews and study notes on 3D vision, generative models, and more
+- **Home**: introduction, research interests, and a publication list with a year filter
+- **CV**: education, papers, awards, work experience, and projects
+- **Publications**: papers with abstracts, BibTeX, and project page links
+- **Blog**: paper reviews and study notes on 3D vision, generative models, and more
 
 ## Build and deployment
 
