@@ -31,7 +31,7 @@ My works focus on Computer Vision research
 <span class="research-field">[1] in the fields of 3D/4D scene understanding:</span><br>
 (1) 2D/3D point tracking, (2) 4D scene reconstruction with Gaussian Splatting;
 
-<span class="research-field">[2] in the fields of generative models:</span><br>
+<span class="research-field">[2] in the fields of 3D/4D scene generation:</span><br>
 (1) vision-language models, (2) vision-language-action models, (3) world models, etc.
 
 <!-- My research areas include Super-Resolution, Video Motion Deblurring, Depth Estimation, and Novel View Synthesis(Neural Radiance Fields, and Gaussian Splatting). I'm also interested in Generative foundation models. -->
