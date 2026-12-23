@@ -166,17 +166,17 @@
         {{ entry.note | strip }}
       </div>
     {% endif %}
-    {% if entry.website %}
-      <div class="project-links">[<a class="project-link" href="{{ entry.website }}">project page</a>]</div>
+    {% if entry.website or entry.arxiv %}
+      <div class="project-links">
+        {% if entry.website %}[<a class="project-link" href="{{ entry.website }}">project page</a>]{% endif %}
+        {% if entry.arxiv %}[<a class="project-link" href="https://arxiv.org/abs/{{ entry.arxiv }}">arXiv</a>]{% endif %}
+      </div>
     {% endif %}
 
     <!-- Links/Buttons -->
     <div class="links">
       {% if entry.abstract %}
         <a class="abstract btn btn-sm z-depth-0" role="button">Abstract</a>
-      {% endif %}
-      {% if entry.arxiv %}
-        <a href="http://arxiv.org/abs/{{ entry.arxiv }}" class="btn btn-sm z-depth-0" role="button">arXiv</a>
       {% endif %}
       {% if entry.bibtex_show %}
         <a class="bibtex btn btn-sm z-depth-0" role="button">BibTeX</a>
@@ -292,10 +292,24 @@
     {% endif %}
 
     {% if entry.bibtex_show %}
+      {% if entry.arxiv %}
+        {% assign lb = '{' %}
+        {% assign rb = '}' %}
+        {% assign arxiv_year = entry.arxiv | slice: 0, 2 | prepend: '20' %}
+        {% capture arxiv_authors %}{% for author in entry.author_array %}{{ author.last }}, {{ author.first }}{% unless forloop.last %} and {% endunless %}{% endfor %}{% endcapture %}
+        {% capture bibtex_text %}@article{{ lb }}{{ entry.key }},
+  title   = {{ lb }}{{ entry.title }}{{ rb }},
+  author  = {{ lb }}{{ arxiv_authors }}{{ rb }},
+  journal = {{ lb }}arXiv preprint arXiv:{{ entry.arxiv }}{{ rb }},
+  year    = {{ lb }}{{ arxiv_year }}{{ rb }}
+{{ rb }}{% endcapture %}
+      {% else %}
+        {% assign bibtex_text = entry.bibtex | hideCustomBibtex %}
+      {% endif %}
       <!-- Hidden bibtex block -->
       <div class="bibtex hidden">
         {% highlight bibtex %}
-        {{- entry.bibtex | hideCustomBibtex -}}
+        {{- bibtex_text -}}
         {% endhighlight %}
       </div>
     {% endif %}
